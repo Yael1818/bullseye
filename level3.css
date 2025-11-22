@@ -1,0 +1,242 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%; 
+  width: 100%;
+  background-image: url('./image/game.png'); /* Replace 'path_to_your_image.jpg' with your image file path */
+  background-size: cover; 
+  background-position: center; 
+  height: 100%; 
+  width:100% ;/* Ensures the container takes the full height of the viewport */
+  /* display: flex; */
+  justify-content: center; /* Centers content horizontally */
+  align-items: center; /* Centers content vertically */
+  color: #fff; /* Text color */
+  font-family: Arial, sans-serif; /* Optional: Specify font */
+  text-align: center; /* Optional: Align text */
+}
+img {
+  width: 8%; /* Set the maximum width of the images */
+  height: 8%; /* Maintain the aspect ratio */
+  margin: 1%; 
+  margin-top: 2.7%;
+  margin-bottom: 2.7%;
+  filter: saturate(150%);
+
+}
+.madaf img:hover {
+    transform: scale(1.2); /* Scale up the image */
+    filter: saturate(100%);
+}
+
+.candle {
+width: 5%; /* Set the maximum width of the images */
+height: 5%; /* Maintain the aspect ratio */
+margin: 1%;
+margin-left: 2.7%;
+margin-right: 2.7%;
+}
+
+
+#ner {
+
+
+  position: fixed;
+  top: 25%;
+  left: 10%;
+  transform: translateY(-50%);
+  width: 10%; 
+  height: 15%;
+}
+#cake1 {
+  position: fixed;
+  top: 45%;
+  left:5%;
+  transform: translateY(-100%);
+  width: 20%;
+  height: 20%;
+ 
+  /* background-color: rgb(168, 24, 24); */
+}
+#cake2 {
+  position: fixed;
+  top:57%;
+  left: 0%;
+  transform: translateY(-92%);
+  width: 30%;
+  height: 25%;
+  
+  
+}
+#cake3 {
+  position: fixed;
+  top: 60%;
+  left: -5%;
+  transform: translateY(-50%);
+  width: 40%;
+  height: 30%;
+ 
+  
+}
+.imageContainer {
+width: 10%;
+height: 10%;
+display: flex;
+flex-direction: column;
+position: absolute;
+top: 0; 
+right: 0;
+}
+.nerImage {
+width: 20%;
+height: 20%;
+margin-left: 40%;
+margin-bottom: 0;
+}
+.cake1Image {
+width: 30%;
+height: 30%;
+margin-left: 35%;
+margin-top: -1%;
+margin-bottom: -4%;
+}
+.cake2Image {
+width: 45.5%;
+height: 100%;
+margin-left: 27%;
+margin-top: -2%;
+margin-bottom: -2%;
+}
+.cake3Image {
+width: 60%;
+height: 180%;
+margin-top: -2.5%;
+margin-left: 20%;
+}
+.valueDisplay{
+  background-color: blue;
+}
+#overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black */
+  z-index: 9998; /* Below the popup but above other content */
+}
+
+#popup, #popupSummit, #popupFailed {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10%;
+  height: 10%;
+  padding: 20%;
+  border-radius: 10%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  z-index: 9999;
+}
+
+#popup {
+  background-color: rgb(134, 33, 236);
+}
+#linksContainerPopup {
+display: flex; /* Use flexbox to layout links in a row */
+justify-content: center; /* Center the links horizontally */
+}
+#linksContainerPopup a {
+display: block;
+margin-left: 5%;
+margin-right: 5%;
+text-decoration: none;
+transition: color 0.3s ease-in-out; /* Add transition for smooth color change */
+}
+#popupSummit {
+  background-color: rgb(255, 0, 0);
+  border-radius: 0px;
+}
+#linksContainerSummit{
+display: flex; /* Use flexbox to layout links in a row */
+justify-content: center; /* Center the links horizontally */
+}
+
+
+#linksContainerSummit a{
+display: block;
+margin-left: 5%; /* Add space between links */
+margin-right: 5%;
+text-decoration: none;
+transition: color 0.3s ease-in-out; /* Add transition for smooth color change */
+}
+
+#popupFailed {
+  background-color: rgb(13, 15, 8);
+}
+#linksContainerPopupFailed {
+display: flex; /* Use flexbox to layout links in a row */
+justify-content: center; /* Center the links horizontally */
+}
+
+
+#linksContainerPopupFailed a {
+display: block;
+margin-left: 5%; /* Add space between links */
+margin-right: 5%;
+text-decoration: none;
+transition: color 0.3s ease-in-out; /* Add transition for smooth color change */
+}
+
+
+#popup a, #popupSummit a, #popupFailed a {
+display: inline-block;
+margin-left: 2%;
+margin-right: 2%;
+margin-top:20%;
+padding: 10px 20px;
+background-color: #ededed;
+border-radius: 50px;
+text-decoration: none;
+color:crimson ;
+font-size: 100%;
+font-weight: bold;
+transition: transform 0.3s, box-shadow 0.3s, color 0.3s;
+}
+#popup a:hover{
+background-color:rgb(66, 60, 65) ;
+}
+#popupSummit a:hover{
+background-color:slategray;
+}
+#popupFailed a:hover{
+background-color:slategrey ;
+}
+
+
+
+
+#displayButton:hover{
+ background-color: rgb(220, 20, 120);
+}
+#displayButton{
+  border-radius: 30px;
+  background-color: rgb(241, 132, 187);
+  width: 10%;
+ height: 5%;
+ margin-top: 3%;
+ }
+ #geuss{
+  font-family:fantasy;
+  color:crimson ;
+  font-size:150%;
+  position: fixed; /* Position it relative to the viewport */
+  left: 7%; /* Position it at the left edge */
+  top: 10%; /* Adjust this value to position vertically */
+  transform: translateY(-50%); /* Center vertically */
+  background-color: #f0f0f0;
+  border-radius: 40px;
+  padding: 20px;
+}

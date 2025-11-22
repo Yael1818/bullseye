@@ -1,0 +1,9 @@
+# Ignore Visual Studio temporary files
+.vs/
+
+# Ignore OS generated files
+Thumbs.db
+.DS_Store
+
+# Ignore node_modules if you have JS dependencies
+node_modules/

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="summit.css">
+</head>
+
+
+<body>
+    <div class="background-image"></div>
+
+    
+    <div class="content">
+    <h1 id="title">שיאים</h1>
+        <div> 
+            <p id="level1">רמה 1</p>
+            <p id="f1"></p>
+            <p id="s1"></p>
+            <p id="t1"></p>
+        </div> 
+        <div> 
+            <p id="level2">רמה 2</p>
+            <p id="f2"></p>
+            <p id="s2"></p>
+            <p id="t2"></p>
+        </div> 
+        <div> 
+            <p id="level3">רמה 3</p>
+            <p id="f3"></p>
+            <p id="s3"></p>
+            <p id="t3"></p>
+        </div> 
+
+    </div>
+    <a href="homepage.html" > חזרה לתפריט ראשי</a> 
+        <script>
+
+let first2N;
+let first2S;
+
+let second2N;
+let second2S;
+
+let third2N;
+let third2S;
+
+first2S = localStorage.getItem("savedValueFirst2");//savedValue1;
+first2N = localStorage.getItem("savedValueFirst2Name");
+
+
+second2S = localStorage.getItem("savedValueScond2");//savedValue1;
+second2N = localStorage.getItem("savedValueScond2Name");
+
+
+third2S = localStorage.getItem("savedValueThird2");//savedValue1;
+third2N = localStorage.getItem("savedValueThird2Name");
+
+
+
+if(first2S !=null&&first2S!=17) 
+document.getElementById("f2").textContent = (17-first2S)*10+"-"+first2N+" :מקום ראשון"
+if(second2S !=null&&second2S!=17)  
+document.getElementById("s2").textContent = (17-second2S)*10+"-"+second2N+" :מקום שני"
+if(third2S !=null&&third2S!=17)  
+document.getElementById("t2").textContent = (17-third2S)*10+"-"+third2N+" :מקום שלישי"
+
+
+let first1N;
+let first1S;
+
+let second1N;
+let second1S;
+
+let third1N;
+let third1S;
+
+first1S = localStorage.getItem("savedValueFirst1");//savedValue1;
+first1N = localStorage.getItem("savedValueFirst1Name");
+
+
+second1S = localStorage.getItem("savedValueScond1");//savedValue1;
+second1N = localStorage.getItem("savedValueScond1Name");
+
+
+third1S = localStorage.getItem("savedValueThird1");//savedValue1;
+third1N = localStorage.getItem("savedValueThird1Name");
+
+
+if(first1S !=null&&first1S!=17){
+document.getElementById("f1").textContent = (17-first1S)*10+"-"+first1N+" :מקום ראשון"
+}
+if(second1S !=null&&second1S!=17){
+document.getElementById("s1").textContent = (17-second1S)*10+"-"+second1N+" :מקום שני"
+}
+if(third1S !=null&&third1S!=17){
+document.getElementById("t1").textContent = (17-third1S)*10+"-"+third1N+" :מקום שלישי"
+}
+let first3N;
+let first3S;
+
+let second3N;
+let second3S;
+
+let third3N;
+let third3S;
+
+first3S = localStorage.getItem("savedValueFirst3");//savedValue3;
+first3N = localStorage.getItem("savedValueFirst3Name");
+
+
+second3S = localStorage.getItem("savedValueScond3");//savedValue3;
+second3N = localStorage.getItem("savedValueScond3Name");
+
+
+third3S = localStorage.getItem("savedValueThird3");//savedValue3;
+third3N = localStorage.getItem("savedValueThird3Name");
+
+
+if(first3S !=null&&first3S!=17){
+document.getElementById("f3").textContent = (17-first3S)*10+"-"+first3N+" :מקום ראשון"
+}
+if(second3S !=null&&second3S!=17){
+document.getElementById("s3").textContent = (17-second3S)*10+"-"+second3N+" :מקום שני"
+}
+if(third3S !=null&&third3S!=17){
+document.getElementById("t3").textContent = (17-third3S)*10+"-"+third3N+" :מקום שלישי"
+}
+
+ </script>
+</body>
+</html>

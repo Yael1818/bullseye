@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="level3.css">
+
+</head>
+
+<body>
+  
+    <script src="level3.js"></script>
+    <p id="geuss">16</p>
+
+    <div id="ner"></div>
+    <div id="cake1"></div>
+    <div id="cake2"></div>
+    <div id="cake3"></div>
+   
+    <audio id="win" src="./sound/win.mp3"></audio>
+    <audio id="fail" src="./sound/fail.wav"></audio>
+    <audio id="sound2" src="./sound/sound2.mp3"></audio>
+    <div class="madaf">
+        <img class="candle" src="./image/cake20.png" alt="p" onclick="chooseNer(this)">
+        <img  class="candle" src="./image/cake19.png" alt="p" onclick="chooseNer(this)">
+        <img  class="candle" src="./image/cake18.png" alt="p" onclick="chooseNer(this)">
+        <img  class="candle" src="./image/cake17.png" alt="p" onclick="chooseNer(this)">
+        <img class="candle"  src="./image/cake16.png" alt="p" onclick="chooseNer(this)">
+    </div>
+
+   
+    <div class="madaf">
+        <img src="./image/cake15.png" alt="p" onclick="chooseCake1(this)">
+        <img src="./image/cake14.png" alt="p" onclick="chooseCake1(this)">
+        <img src="./image/cake13.png" alt="p" onclick="chooseCake1(this)">
+        <img src="./image/cake12.png" alt="p" onclick="chooseCake1(this)">
+        <img src="./image/cake11.png" alt="p" onclick="chooseCake1(this)">
+    </div>
+    
+    <div class="madaf">
+        <img src="./image/cake10.png" alt="p" onclick="chooseCake2(this)">
+        <img src="./image/cake9.png" alt="p" onclick="chooseCake2(this)">
+        <img src="./image/cake8.png" alt="p" onclick="chooseCake2(this)">
+        <img src="./image/cake7.png" alt="p" onclick="chooseCake2(this)">
+        <img src="./image/cake6.png" alt="p" onclick="chooseCake2(this)">
+    </div>
+   
+    <div class="madaf">
+        <img src="./image/cake5.png" alt="p" onclick="chooseCake3(this)">
+        <img src="./image/cake4.png" alt="p" onclick="chooseCake3(this)">
+        <img src="./image/cake3.png" alt="p" onclick="chooseCake3(this)">
+        <img src="./image/cake2.png" alt="p" onclick="chooseCake3(this)">
+        <img src="./image/cake1.png" alt="p" onclick="chooseCake3(this)">
+    </div>
+        
+    <button id="displayButton" onclick="displayImages()" disabled>לאישור</button>
+    <div id="overlay"></div>
+    <div id="popup">
+    <img id="popupImg" src="./image/win.gif" alt="w" style="width: 400%;height: 700% ; margin-left:-130% ; margin-right:auto  ;margin-top: -200%;align-items: center;">
+    <div id="content"></div>
+    <div id="linksContainerPopup">
+        <a href="homepage.html" onclick="sound1()">תפריט ראשי </a>
+       <a href="level3.html" onclick="sound1()">משחק חדש</a>
+        </div>
+    </div>
+    <div id="popupSummit">
+        <img id="popupImg" src="./image/summit.gif" alt="w" style="width: 400%;height: 700% ; margin-left:-148% ; margin-right:auto  ;margin-top: -200%;align-items: center;">
+        <div id="contentSummit"></div>
+        <div id="linksContainerSummit">
+        <a href="homepage.html">תפריט ראשי</a>
+        <a href="level3.html">משחק חדש</a>
+    </div>
+</div>
+    <div id="popupFailed">
+        <img id="popupFailedImg" src="./image/כשלון.png" alt="w" style="width: 380%;height: 750% ; margin-left:-130%   ;margin-top: -180%;align-items: center;">
+        <div id="linksContainerPopupFailed">
+        <a href="homepage.html">תפריט ראשי</a>
+        <a href="level3.html">משחק חדש</a>
+        </div>
+    </div>
+</div>
+</body>
+
+</html>
